@@ -1,4 +1,4 @@
-# Animated Artwork - Interactive Camera Tracking Project
+# Interactive Artwork - Camera Tracking with Rive
 
 An interactive artwork that uses computer vision to track hand gestures and facial movements, displaying them through a Rive animation controlled via WebSocket communication.
 
