@@ -10,21 +10,14 @@ Your animated artwork responds to hand gestures with these emotional states:
 - **Backend State**: `"neutral"`
 - **Visual**: Green state indicator
 
-### 2. **Shy**
-- **Trigger**: 👏 Applause (both hands clapping)
-- **Description**: Character becomes shy when receiving applause
-- **Backend State**: `"shy"`
-- **Visual**: Pink state indicator
-- **Detection**: When both hands are close together and detected as clapping
-
-### 3. **Scared**
+### 2. **Scared**
 - **Trigger**: 👊 Fist (closed hand)
 - **Description**: Character gets scared when seeing a threatening fist
 - **Backend State**: `"scared"`
 - **Visual**: Red state indicator
 - **Detection**: When hand is closed into a fist shape
 
-### 4. **Annoyed**
+### 3. **Annoyed**
 - **Trigger**: 👋 Waving (open hand moving)
 - **Description**: Character gets annoyed when someone waves at it
 - **Backend State**: `"annoyed"`
@@ -37,9 +30,8 @@ The backend processes gestures in this priority order (highest to lowest):
 
 ```
 1. SCARED (Fist)      - Highest priority
-2. ANNOYED (Waving)   - Medium-high priority
-3. SHY (Applause)     - Medium-low priority
-4. NEUTRAL (Default)  - Lowest priority (fallback)
+2. ANNOYED (Waving)   - Medium priority
+3. NEUTRAL (Default)  - Lowest priority (fallback)
 ```
 
 **Example**: If you're waving AND have a fist up, the system will show "scared" because fist has higher priority.
@@ -56,8 +48,6 @@ if left_gesture == "fist" or right_gesture == "fist":
     state = "scared"
 elif left_gesture == "waving" or right_gesture == "waving":
     state = "annoyed"
-elif clap_sm:
-    state = "shy"
 # else: state remains "neutral"
 ```
 
@@ -66,7 +56,6 @@ elif clap_sm:
 ```typescript
 export type TrackingState =
   | 'neutral'   // Default state
-  | 'shy'       // Applause detected
   | 'scared'    // Fist detected
   | 'annoyed';  // Waving detected
 ```
@@ -78,7 +67,6 @@ The backend uses MediaPipe hand tracking (when available) to detect:
 - **Fist**: All fingers curled down, hand closed
 - **Open Hand**: All fingers extended, hand open
 - **Waving**: Open hand + wrist movement detected
-- **Clapping**: Both hands detected close together
 
 ## 🎨 Rive State Machine Configuration
 
@@ -93,7 +81,6 @@ Your Rive animation should have a state machine with these inputs:
 ### State Triggers (optional)
 You can create triggers or transitions based on the state value:
 - `neutral` → Default animation loop
-- `shy` → Blushing/hiding animation
 - `scared` → Frightened/cowering animation
 - `annoyed` → Frustrated/irritated animation
 
@@ -104,7 +91,7 @@ Camera
   ↓
 MediaPipe Hand Tracking
   ↓
-Gesture Recognition (fist/waving/clapping)
+Gesture Recognition (fist/waving)
   ↓
 State Priority Logic
   ↓
@@ -128,10 +115,9 @@ You'll see:
   - 🟠 Orange = ANNOYED
   - 🌸 Pink = SHY
 
-- **Gesture Instructions**: Bottom-left corner shows:
+- **Gesture Triggers**:
   - 👊 Fist → Scared
-  - 👋 Wave → Annoyed
-  - 👏 Clap → Shy
+  - 👋 Wave → Shy
 
 - **Tracking Visualization**:
   - Green circle around detected head
@@ -143,7 +129,6 @@ You'll see:
 1. **Test Neutral**: Do nothing, hands down → should show "neutral"
 2. **Test Scared**: Make a fist with either hand → should show "scared"
 3. **Test Annoyed**: Open hand and wave side to side → should show "annoyed"
-4. **Test Shy**: Clap your hands together → should show "shy"
 
 ## 🐛 Troubleshooting
 
@@ -156,7 +141,6 @@ You'll see:
 ### Gesture not detected?
 - **Fist**: Make sure all fingers are clearly curled
 - **Waving**: Hand must be open AND moving
-- **Clapping**: Both hands must be visible and close together
 
 ### State stuck on one value?
 - Check backend console for gesture detection logs

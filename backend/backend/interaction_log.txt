@@ -1,0 +1,881 @@
+
+============================================================
+New Session - 2026-01-27 20:23:58
+============================================================
+[20:23:59] Artwork state: None -> neutral
+[20:24:12] Artwork state: neutral -> sleepy
+[20:24:12] Artwork state: sleepy -> annoyed
+[20:24:12] Artwork state: annoyed -> sleepy
+[20:24:12] Artwork state: sleepy -> annoyed
+[20:24:14] Artwork state: annoyed -> sleepy
+[20:24:19] Artwork state: sleepy -> annoyed
+[20:24:19] Gesture detected: idle
+[20:24:19] Artwork state: annoyed -> neutral
+[20:24:20] Gesture detected: waving
+[20:24:20] Artwork state: neutral -> shy
+[20:24:24] Gesture detected: idle
+[20:24:24] Artwork state: shy -> neutral
+[20:24:24] Gesture detected: fist
+[20:24:24] Artwork state: neutral -> scared
+[20:24:28] Gesture detected: idle
+[20:24:28] Artwork state: scared -> neutral
+[20:24:28] Gesture detected: fist
+[20:24:28] Artwork state: neutral -> scared
+[20:24:28] Artwork state: scared -> neutral
+
+============================================================
+Session Summary
+Duration: 31.40 seconds
+Total gestures: 6
+State changes: 14
+
+States duration (seconds):
+  neutral: 14.80s
+  shy: 4.57s
+  scared: 4.33s
+  sleepy: 5.77s
+  annoyed: 1.92s
+
+Final message:
+I’m so sleepy, it’s too dark in here. I am quietly happy to see you waving.
+============================================================
+
+============================================================
+New Session - 2026-01-27 20:29:25
+============================================================
+[20:29:27] Artwork state: None -> neutral
+
+============================================================
+New Session - 2026-01-27 20:29:37
+============================================================
+
+============================================================
+Session Summary
+Duration: 0.03 seconds
+Total gestures: 0
+State changes: 0
+
+States duration (seconds):
+  neutral: 0.00s
+  shy: 0.00s
+  scared: 0.00s
+  sleepy: 0.00s
+  annoyed: 0.00s
+
+Final message:
+I was here, but nothing really happened.
+============================================================
+[20:29:40] Gesture detected: idle
+[20:29:40] Gesture detected: fist
+[20:29:40] Artwork state: neutral -> scared
+[20:29:41] Gesture detected: idle
+[20:29:41] Artwork state: scared -> neutral
+
+============================================================
+New Session - 2026-01-27 20:29:47
+============================================================
+
+============================================================
+Session Summary
+Duration: 0.03 seconds
+Total gestures: 0
+State changes: 0
+
+States duration (seconds):
+  neutral: 0.00s
+  shy: 0.00s
+  scared: 0.00s
+  sleepy: 0.00s
+  annoyed: 0.00s
+
+Final message:
+I was here, but nothing really happened.
+============================================================
+[20:29:59] Artwork state: neutral -> sleepy
+[20:29:59] Artwork state: sleepy -> neutral
+[20:30:13] Artwork state: neutral -> annoyed
+[20:30:14] Artwork state: annoyed -> neutral
+[20:30:14] Artwork state: neutral -> annoyed
+[20:30:16] Artwork state: annoyed -> neutral
+
+============================================================
+Session Summary
+Duration: 65.92 seconds
+Total gestures: 3
+State changes: 9
+
+States duration (seconds):
+  neutral: 60.58s
+  shy: 0.00s
+  scared: 0.92s
+  sleepy: 0.10s
+  annoyed: 4.31s
+
+Final message:
+Being left alone isn't very fun, you know? I flinched a little at your fist.
+============================================================
+
+============================================================
+New Session - 2026-01-27 20:33:51
+============================================================
+[20:33:52] Artwork state: None -> neutral
+[20:33:55] Artwork state: neutral -> annoyed
+[20:33:55] Artwork state: annoyed -> sleepy
+[20:33:56] Artwork state: sleepy -> annoyed
+[20:33:57] Artwork state: annoyed -> neutral
+[20:33:57] Artwork state: neutral -> annoyed
+[20:33:57] Artwork state: annoyed -> neutral
+[20:33:58] Gesture detected: idle
+[20:33:58] Gesture detected: waving
+[20:33:58] Artwork state: neutral -> shy
+[20:33:59] Gesture detected: idle
+[20:33:59] Artwork state: shy -> neutral
+[20:33:59] Gesture detected: fist
+[20:33:59] Artwork state: neutral -> scared
+[20:34:00] Gesture detected: idle
+[20:34:00] Artwork state: scared -> neutral
+[20:34:00] Gesture detected: waving
+[20:34:00] Artwork state: neutral -> shy
+[20:34:01] Gesture detected: idle
+[20:34:01] Artwork state: shy -> neutral
+[20:34:02] Gesture detected: waving
+[20:34:02] Artwork state: neutral -> shy
+[20:34:03] Gesture detected: idle
+[20:34:03] Artwork state: shy -> neutral
+[20:34:03] Gesture detected: fist
+[20:34:03] Artwork state: neutral -> scared
+[20:34:05] Gesture detected: idle
+[20:34:05] Gesture detected: fist
+[20:34:05] Artwork state: scared -> neutral
+[20:34:07] Gesture detected: idle
+[20:34:07] Artwork state: neutral -> annoyed
+[20:34:07] Artwork state: annoyed -> neutral
+[20:34:07] Gesture detected: waving
+[20:34:07] Artwork state: neutral -> shy
+[20:34:08] Artwork state: shy -> neutral
+[20:34:08] Artwork state: neutral -> shy
+[20:34:08] Artwork state: shy -> neutral
+[20:34:12] Gesture detected: idle
+[20:34:13] Gesture detected: waving
+[20:34:13] Artwork state: neutral -> shy
+[20:34:15] Artwork state: shy -> neutral
+[20:34:19] Gesture detected: idle
+
+============================================================
+Session Summary
+Duration: 41.27 seconds
+Total gestures: 17
+State changes: 25
+
+States duration (seconds):
+  neutral: 30.85s
+  shy: 5.47s
+  scared: 3.05s
+  sleepy: 0.11s
+  annoyed: 1.79s
+
+Final message:
+Your wave makes me a bit bashful. That gesture made me nervous.
+============================================================
+
+============================================================
+New Session - 2026-01-27 20:43:43
+============================================================
+[20:43:44] Artwork state: None -> neutral
+[20:44:15] Gesture detected: idle
+[20:44:15] Gesture detected: waving
+[20:44:15] Artwork state: neutral -> shy
+[20:44:16] Gesture detected: idle
+[20:44:16] Artwork state: shy -> neutral
+[20:44:16] Gesture detected: fist
+[20:44:16] Artwork state: neutral -> scared
+[20:44:17] Artwork state: scared -> neutral
+[20:44:18] Artwork state: neutral -> annoyed
+[20:44:18] Artwork state: annoyed -> sleepy
+[20:44:18] Artwork state: sleepy -> annoyed
+[20:44:19] Artwork state: annoyed -> sleepy
+[20:44:23] Artwork state: sleepy -> annoyed
+[20:44:23] Gesture detected: idle
+[20:44:23] Artwork state: annoyed -> neutral
+
+============================================================
+Session Summary
+Duration: 56.13 seconds
+Total gestures: 5
+State changes: 11
+
+States duration (seconds):
+  neutral: 47.04s
+  shy: 0.91s
+  scared: 0.71s
+  sleepy: 5.75s
+  annoyed: 1.72s
+
+Final message:
+I could really use some light to wake up. I noticed you disappeared for a while.
+============================================================
+
+============================================================
+New Session - 2026-01-27 20:47:41
+============================================================
+[20:47:42] Artwork state: None -> neutral
+[20:47:46] Gesture detected: idle
+[20:50:00] Gesture detected: fist
+[20:50:00] Artwork state: neutral -> scared
+[20:50:01] Artwork state: scared -> neutral
+[20:50:01] Gesture detected: idle
+[20:50:30] Gesture detected: fist
+[20:50:30] Artwork state: neutral -> scared
+[20:50:30] Artwork state: scared -> neutral
+[20:50:37] Gesture detected: idle
+[20:50:44] Gesture detected: waving
+[20:50:44] Artwork state: neutral -> shy
+[20:50:46] Gesture detected: idle
+[20:50:46] Artwork state: shy -> neutral
+[20:50:46] Gesture detected: waving
+[20:50:46] Artwork state: neutral -> shy
+[20:50:47] Gesture detected: idle
+[20:50:47] Artwork state: shy -> neutral
+[20:50:52] Artwork state: neutral -> annoyed
+[20:50:52] Artwork state: annoyed -> neutral
+[20:50:52] Gesture detected: fist
+[20:50:52] Artwork state: neutral -> scared
+[20:50:53] Artwork state: scared -> neutral
+[20:51:14] Gesture detected: idle
+
+============================================================
+Session Summary
+Duration: 245.14 seconds
+Total gestures: 11
+State changes: 13
+
+States duration (seconds):
+  neutral: 241.97s
+  shy: 2.46s
+  scared: 0.61s
+  sleepy: 0.00s
+  annoyed: 0.10s
+
+Final message:
+Your wave makes me a bit bashful. I flinched a little at your fist.
+============================================================
+
+============================================================
+New Session - 2026-01-27 20:51:47
+============================================================
+[20:51:48] Artwork state: None -> neutral
+[20:52:02] Gesture detected: idle
+[20:52:02] Gesture detected: waving
+[20:52:02] Artwork state: neutral -> shy
+[20:52:03] Gesture detected: idle
+[20:52:03] Artwork state: shy -> neutral
+[20:52:03] Gesture detected: fist
+[20:52:03] Artwork state: neutral -> scared
+[20:52:06] Gesture detected: idle
+[20:52:06] Artwork state: scared -> neutral
+[20:52:06] Gesture detected: waving
+[20:52:06] Artwork state: neutral -> shy
+[20:52:08] Gesture detected: idle
+[20:52:08] Artwork state: shy -> neutral
+[20:52:08] Gesture detected: fist
+[20:52:08] Artwork state: neutral -> scared
+[20:52:08] Gesture detected: idle
+[20:52:08] Artwork state: scared -> neutral
+[20:52:09] Gesture detected: fist
+[20:52:09] Artwork state: neutral -> scared
+[20:52:11] Artwork state: scared -> neutral
+
+============================================================
+Session Summary
+Duration: 29.60 seconds
+Total gestures: 10
+State changes: 11
+
+States duration (seconds):
+  neutral: 23.17s
+  shy: 2.53s
+  scared: 3.90s
+  sleepy: 0.00s
+  annoyed: 0.00s
+
+Final message:
+Whoa! That scared me with that fist! I feel a bit timid as you interact gently.
+============================================================
+
+============================================================
+New Session - 2026-01-27 20:53:31
+============================================================
+[20:53:32] Gesture detected: idle
+[20:53:32] Artwork state: None -> neutral
+[20:53:33] Gesture detected: fist
+[20:53:33] Artwork state: neutral -> scared
+[20:53:34] Gesture detected: idle
+[20:53:34] Artwork state: scared -> neutral
+[20:53:34] Gesture detected: fist
+[20:53:34] Artwork state: neutral -> scared
+[20:53:35] Gesture detected: idle
+[20:53:35] Artwork state: scared -> neutral
+[20:53:37] Gesture detected: fist
+[20:53:37] Artwork state: neutral -> scared
+[20:53:37] Gesture detected: idle
+[20:53:37] Artwork state: scared -> neutral
+[20:53:52] Gesture detected: fist
+[20:53:52] Artwork state: neutral -> scared
+[20:53:53] Gesture detected: idle
+[20:53:53] Artwork state: scared -> neutral
+[20:53:54] Gesture detected: waving
+[20:53:54] Artwork state: neutral -> shy
+[20:53:55] Artwork state: shy -> neutral
+[20:53:57] Artwork state: neutral -> annoyed
+[20:53:57] Artwork state: annoyed -> sleepy
+[20:53:57] Artwork state: sleepy -> annoyed
+[20:53:58] Artwork state: annoyed -> sleepy
+[20:54:01] Artwork state: sleepy -> annoyed
+[20:54:02] Gesture detected: idle
+[20:54:02] Artwork state: annoyed -> neutral
+[20:54:02] Gesture detected: waving
+[20:54:02] Artwork state: neutral -> shy
+[20:54:03] Gesture detected: idle
+[20:54:03] Artwork state: shy -> neutral
+[20:54:03] Artwork state: neutral -> shy
+[20:54:03] Artwork state: shy -> neutral
+[20:54:03] Artwork state: neutral -> shy
+[20:54:04] Artwork state: shy -> neutral
+[20:54:04] Artwork state: neutral -> annoyed
+[20:54:04] Artwork state: annoyed -> sleepy
+[20:54:05] Artwork state: sleepy -> annoyed
+[20:54:05] Artwork state: annoyed -> sleepy
+[20:54:07] Artwork state: sleepy -> annoyed
+[20:54:07] Artwork state: annoyed -> neutral
+[20:55:02] Gesture detected: waving
+[20:55:02] Artwork state: neutral -> shy
+[20:55:02] Gesture detected: idle
+[20:55:02] Artwork state: shy -> neutral
+[20:55:06] Gesture detected: waving
+[20:55:06] Artwork state: neutral -> shy
+[20:55:06] Gesture detected: idle
+[20:55:06] Artwork state: shy -> neutral
+[20:55:12] Gesture detected: waving
+[20:55:12] Artwork state: neutral -> shy
+[20:55:12] Gesture detected: idle
+[20:55:12] Artwork state: shy -> neutral
+[20:55:16] Artwork state: neutral -> annoyed
+[20:55:16] Artwork state: annoyed -> neutral
+[20:55:16] Gesture detected: fist
+[20:55:16] Artwork state: neutral -> scared
+[20:55:16] Artwork state: scared -> neutral
+[20:55:21] Gesture detected: idle
+[20:55:22] Gesture detected: fist
+[20:55:22] Artwork state: neutral -> scared
+[20:55:23] Gesture detected: idle
+[20:55:23] Artwork state: scared -> annoyed
+[20:55:23] Artwork state: annoyed -> neutral
+[20:55:24] Gesture detected: fist
+[20:55:24] Artwork state: neutral -> scared
+[20:55:26] Artwork state: scared -> neutral
+[20:55:30] Gesture detected: idle
+[20:55:38] Gesture detected: waving
+[20:55:38] Artwork state: neutral -> shy
+[20:55:39] Artwork state: shy -> neutral
+[20:55:39] Artwork state: neutral -> shy
+[20:55:39] Artwork state: shy -> neutral
+
+============================================================
+Session Summary
+Duration: 214.79 seconds
+Total gestures: 26
+State changes: 48
+
+States duration (seconds):
+  neutral: 193.75s
+  shy: 5.57s
+  scared: 5.98s
+  sleepy: 7.01s
+  annoyed: 2.47s
+
+Final message:
+I was dreaming for a moment, the darkness is nice. I flinched a little at your fist.
+============================================================
+
+============================================================
+New Session - 2026-01-27 20:57:08
+============================================================
+[20:57:09] Artwork state: None -> neutral
+[20:57:23] Gesture detected: idle
+[20:57:23] Artwork state: neutral -> annoyed
+[20:57:23] Gesture detected: waving
+[20:57:23] Artwork state: annoyed -> shy
+[20:57:25] Gesture detected: idle
+[20:57:25] Artwork state: shy -> neutral
+[20:57:25] Gesture detected: fist
+[20:57:25] Artwork state: neutral -> scared
+[20:57:26] Artwork state: scared -> neutral
+[20:57:27] Artwork state: neutral -> annoyed
+[20:57:27] Artwork state: annoyed -> sleepy
+[20:57:29] Artwork state: sleepy -> neutral
+[20:57:30] Gesture detected: idle
+[20:57:31] Gesture detected: fist
+[20:57:31] Artwork state: neutral -> scared
+[20:57:31] Artwork state: scared -> neutral
+[20:57:34] Artwork state: neutral -> annoyed
+[20:57:35] Artwork state: annoyed -> neutral
+[20:57:41] Gesture detected: idle
+[20:57:41] Gesture detected: waving
+[20:57:41] Artwork state: neutral -> shy
+[20:57:41] Gesture detected: idle
+[20:57:41] Artwork state: shy -> neutral
+[20:57:42] Gesture detected: waving
+[20:57:42] Artwork state: neutral -> shy
+[20:57:42] Gesture detected: idle
+[20:57:42] Artwork state: shy -> neutral
+[20:57:42] Gesture detected: waving
+[20:57:42] Artwork state: neutral -> shy
+[20:57:42] Gesture detected: idle
+[20:57:42] Artwork state: shy -> neutral
+[20:57:42] Gesture detected: waving
+[20:57:42] Artwork state: neutral -> shy
+[20:57:43] Gesture detected: idle
+[20:57:43] Artwork state: shy -> neutral
+[20:57:43] Gesture detected: waving
+[20:57:43] Artwork state: neutral -> shy
+[20:57:43] Gesture detected: idle
+[20:57:43] Artwork state: shy -> neutral
+[20:57:43] Gesture detected: waving
+[20:57:43] Artwork state: neutral -> shy
+[20:57:43] Gesture detected: idle
+[20:57:43] Artwork state: shy -> neutral
+[20:57:43] Gesture detected: waving
+[20:57:43] Artwork state: neutral -> shy
+[20:57:44] Gesture detected: idle
+[20:57:44] Artwork state: shy -> neutral
+[20:57:44] Gesture detected: waving
+[20:57:44] Artwork state: neutral -> shy
+[20:57:44] Gesture detected: idle
+[20:57:44] Artwork state: shy -> neutral
+[20:57:44] Artwork state: neutral -> annoyed
+[20:57:44] Gesture detected: waving
+[20:57:44] Artwork state: annoyed -> shy
+[20:57:46] Gesture detected: idle
+[20:57:46] Artwork state: shy -> neutral
+[20:57:47] Gesture detected: waving
+[20:57:47] Artwork state: neutral -> shy
+[20:57:50] Gesture detected: idle
+[20:57:50] Artwork state: shy -> neutral
+[20:57:50] Gesture detected: fist
+[20:57:50] Artwork state: neutral -> scared
+[20:57:52] Gesture detected: idle
+[20:57:52] Artwork state: scared -> neutral
+[20:57:52] Gesture detected: waving
+[20:57:52] Artwork state: neutral -> shy
+[20:57:53] Gesture detected: idle
+[20:57:53] Artwork state: shy -> neutral
+[20:57:57] Gesture detected: fist
+[20:57:57] Artwork state: neutral -> scared
+[20:57:58] Artwork state: scared -> neutral
+[20:57:58] Gesture detected: idle
+[20:57:58] Gesture detected: fist
+[20:57:58] Artwork state: neutral -> scared
+[20:57:58] Gesture detected: idle
+[20:57:58] Artwork state: scared -> neutral
+[20:58:04] Artwork state: neutral -> annoyed
+[20:58:05] Artwork state: annoyed -> sleepy
+[20:58:07] Artwork state: sleepy -> annoyed
+[20:58:07] Artwork state: annoyed -> neutral
+[20:58:08] Artwork state: neutral -> annoyed
+[20:58:09] Artwork state: annoyed -> neutral
+[20:58:09] Artwork state: neutral -> annoyed
+[20:58:09] Artwork state: annoyed -> neutral
+[20:58:12] Artwork state: neutral -> annoyed
+[20:58:12] Artwork state: annoyed -> neutral
+[20:58:13] Artwork state: neutral -> annoyed
+[20:58:14] Artwork state: annoyed -> neutral
+[20:58:21] Artwork state: neutral -> sleepy
+[20:58:21] Artwork state: sleepy -> neutral
+[20:58:40] Gesture detected: fist
+[20:58:40] Artwork state: neutral -> scared
+[20:58:40] Artwork state: scared -> neutral
+[20:58:41] Gesture detected: idle
+[20:58:44] Gesture detected: waving
+[20:58:44] Artwork state: neutral -> shy
+[20:58:45] Gesture detected: idle
+[20:58:45] Artwork state: shy -> neutral
+[20:58:46] Gesture detected: waving
+[20:58:46] Artwork state: neutral -> shy
+[20:58:47] Gesture detected: idle
+[20:58:47] Artwork state: shy -> neutral
+[20:58:49] Gesture detected: fist
+[20:58:49] Artwork state: neutral -> scared
+[20:58:49] Artwork state: scared -> neutral
+[20:58:49] Gesture detected: idle
+[20:58:52] Gesture detected: fist
+[20:58:52] Artwork state: neutral -> scared
+[20:58:52] Artwork state: scared -> neutral
+[20:58:53] Gesture detected: idle
+[20:59:22] Gesture detected: fist
+[20:59:22] Artwork state: neutral -> scared
+[20:59:22] Artwork state: scared -> neutral
+[20:59:22] Gesture detected: idle
+[20:59:27] Gesture detected: fist
+[20:59:27] Artwork state: neutral -> scared
+[20:59:27] Gesture detected: idle
+[20:59:27] Artwork state: scared -> neutral
+[20:59:29] Gesture detected: fist
+[20:59:29] Artwork state: neutral -> scared
+[20:59:29] Gesture detected: idle
+[20:59:29] Artwork state: scared -> neutral
+[20:59:29] Gesture detected: fist
+[20:59:29] Artwork state: neutral -> scared
+[20:59:30] Gesture detected: idle
+[20:59:30] Artwork state: scared -> neutral
+[20:59:30] Gesture detected: fist
+[20:59:30] Artwork state: neutral -> scared
+[20:59:30] Gesture detected: idle
+[20:59:30] Artwork state: scared -> neutral
+[20:59:32] Gesture detected: fist
+[20:59:32] Artwork state: neutral -> scared
+[20:59:32] Artwork state: scared -> neutral
+[20:59:32] Artwork state: neutral -> scared
+[20:59:36] Gesture detected: idle
+[20:59:36] Artwork state: scared -> neutral
+[20:59:37] Gesture detected: fist
+[20:59:37] Artwork state: neutral -> scared
+[20:59:37] Gesture detected: idle
+[20:59:37] Artwork state: scared -> neutral
+
+============================================================
+Session Summary
+Duration: 149.42 seconds
+Total gestures: 59
+State changes: 82
+
+States duration (seconds):
+  neutral: 120.50s
+  shy: 8.20s
+  scared: 10.36s
+  sleepy: 4.82s
+  annoyed: 5.54s
+
+Final message:
+I wasn’t expecting that, I’m scared! I feel a bit timid as you interact gently.
+============================================================
+
+============================================================
+New Session - 2026-01-27 21:03:14
+============================================================
+[21:03:15] Artwork state: None -> neutral
+[21:03:16] Gesture detected: idle
+[21:03:20] Artwork state: neutral -> sleepy
+[21:03:20] Artwork state: sleepy -> neutral
+[21:03:24] Artwork state: neutral -> sleepy
+[21:03:24] Artwork state: sleepy -> annoyed
+[21:03:25] Artwork state: annoyed -> sleepy
+[21:03:25] Artwork state: sleepy -> annoyed
+[21:03:25] Artwork state: annoyed -> sleepy
+[21:03:27] Artwork state: sleepy -> annoyed
+[21:03:27] Artwork state: annoyed -> neutral
+[21:03:49] Gesture detected: waving
+[21:03:49] Artwork state: neutral -> shy
+[21:03:49] Gesture detected: idle
+[21:03:49] Artwork state: shy -> neutral
+[21:04:23] Gesture detected: fist
+[21:04:23] Artwork state: neutral -> scared
+[21:04:24] Artwork state: scared -> neutral
+[21:04:24] Artwork state: neutral -> scared
+[21:04:24] Gesture detected: idle
+[21:04:24] Artwork state: scared -> neutral
+[21:04:25] Gesture detected: waving
+[21:04:25] Artwork state: neutral -> shy
+[21:04:26] Gesture detected: idle
+[21:04:26] Artwork state: shy -> neutral
+[21:04:32] Gesture detected: fist
+[21:04:32] Artwork state: neutral -> scared
+[21:04:32] Gesture detected: idle
+[21:04:32] Artwork state: scared -> neutral
+[21:04:33] Gesture detected: fist
+[21:04:33] Artwork state: neutral -> scared
+[21:04:35] Gesture detected: idle
+[21:04:35] Artwork state: scared -> neutral
+[21:04:35] Gesture detected: fist
+[21:04:35] Artwork state: neutral -> scared
+[21:04:35] Gesture detected: idle
+[21:04:35] Artwork state: scared -> neutral
+[21:04:54] Artwork state: neutral -> annoyed
+[21:04:55] Artwork state: annoyed -> neutral
+[21:04:55] Artwork state: neutral -> annoyed
+[21:04:56] Artwork state: annoyed -> neutral
+[21:04:56] Artwork state: neutral -> annoyed
+[21:04:56] Artwork state: annoyed -> neutral
+[21:04:57] Artwork state: neutral -> annoyed
+[21:05:05] Gesture detected: waving
+[21:05:05] Artwork state: annoyed -> shy
+[21:05:06] Artwork state: shy -> annoyed
+[21:05:06] Artwork state: annoyed -> shy
+[21:05:06] Artwork state: shy -> annoyed
+[21:05:12] Gesture detected: idle
+[21:05:19] Gesture detected: waving
+[21:05:19] Artwork state: annoyed -> shy
+[21:05:19] Artwork state: shy -> annoyed
+[21:05:19] Artwork state: annoyed -> shy
+[21:05:19] Artwork state: shy -> annoyed
+[21:05:20] Gesture detected: idle
+[21:05:51] Gesture detected: fist
+[21:05:51] Artwork state: annoyed -> scared
+[21:05:51] Artwork state: scared -> annoyed
+[21:05:51] Artwork state: annoyed -> scared
+[21:05:51] Artwork state: scared -> annoyed
+[21:05:53] Gesture detected: idle
+[21:06:14] Gesture detected: waving
+[21:06:14] Artwork state: annoyed -> shy
+[21:06:14] Artwork state: shy -> annoyed
+[21:06:14] Gesture detected: idle
+[21:06:16] Gesture detected: fist
+[21:06:16] Artwork state: annoyed -> scared
+[21:06:16] Artwork state: scared -> annoyed
+[21:06:16] Artwork state: annoyed -> scared
+[21:06:16] Artwork state: scared -> annoyed
+[21:06:18] Gesture detected: idle
+[21:06:38] Gesture detected: waving
+[21:06:38] Artwork state: annoyed -> shy
+[21:06:39] Gesture detected: idle
+[21:06:39] Artwork state: shy -> annoyed
+[21:06:39] Gesture detected: waving
+[21:06:39] Artwork state: annoyed -> shy
+[21:06:41] Artwork state: shy -> neutral
+
+============================================================
+Session Summary
+Duration: 214.08 seconds
+Total gestures: 26
+State changes: 53
+
+States duration (seconds):
+  neutral: 84.80s
+  shy: 4.23s
+  scared: 2.68s
+  sleepy: 2.50s
+  annoyed: 119.86s
+
+Final message:
+The emptiness makes me a little annoyed. I am quietly happy to see you waving.
+============================================================
+
+============================================================
+New Session - 2026-01-27 21:14:10
+============================================================
+[21:14:12] Artwork state: None -> neutral
+[21:14:14] Gesture detected: idle
+[21:14:17] Artwork state: neutral -> sleepy
+[21:14:17] Artwork state: sleepy -> neutral
+[21:14:24] Artwork state: neutral -> annoyed
+[21:14:24] Artwork state: annoyed -> sleepy
+[21:14:24] Artwork state: sleepy -> annoyed
+[21:14:25] Artwork state: annoyed -> sleepy
+[21:14:27] Artwork state: sleepy -> annoyed
+[21:14:28] Artwork state: annoyed -> sleepy
+[21:14:28] Artwork state: sleepy -> annoyed
+[21:14:29] Artwork state: annoyed -> neutral
+
+============================================================
+Session Summary
+Duration: 68.26 seconds
+Total gestures: 1
+State changes: 11
+
+States duration (seconds):
+  neutral: 61.05s
+  shy: 0.00s
+  scared: 0.00s
+  sleepy: 4.71s
+  annoyed: 2.51s
+
+Final message:
+I was dreaming for a moment, the darkness is nice. Time passes slowly when I'm alone.
+============================================================
+
+============================================================
+New Session - 2026-01-27 21:15:20
+============================================================
+[21:15:21] Artwork state: None -> neutral
+[21:15:25] Artwork state: neutral -> annoyed
+[21:15:26] Artwork state: annoyed -> sleepy
+[21:15:27] Artwork state: sleepy -> annoyed
+[21:15:27] Artwork state: annoyed -> neutral
+[21:15:28] Gesture detected: idle
+[21:15:30] Artwork state: neutral -> annoyed
+[21:15:35] Artwork state: annoyed -> sleepy
+[21:15:36] Artwork state: sleepy -> annoyed
+[21:15:38] Artwork state: annoyed -> sleepy
+[21:15:38] Artwork state: sleepy -> annoyed
+[21:15:43] Artwork state: annoyed -> sleepy
+[21:15:43] Artwork state: sleepy -> annoyed
+[21:15:43] Artwork state: annoyed -> neutral
+[21:15:46] Artwork state: neutral -> annoyed
+[21:15:46] Artwork state: annoyed -> neutral
+[21:15:46] Artwork state: neutral -> annoyed
+[21:15:46] Artwork state: annoyed -> neutral
+[21:15:47] Artwork state: neutral -> annoyed
+[21:15:48] Gesture detected: waving
+[21:15:48] Artwork state: annoyed -> shy
+[21:15:49] Artwork state: shy -> annoyed
+[21:15:50] Gesture detected: idle
+[21:15:54] Artwork state: annoyed -> neutral
+[21:15:54] Artwork state: neutral -> annoyed
+[21:15:58] Artwork state: annoyed -> neutral
+[21:15:59] Artwork state: neutral -> annoyed
+[21:16:01] Artwork state: annoyed -> neutral
+[21:16:01] Artwork state: neutral -> annoyed
+[21:16:02] Artwork state: annoyed -> neutral
+[21:16:03] Artwork state: neutral -> shy
+[21:16:03] Gesture detected: waving
+[21:16:04] Artwork state: shy -> neutral
+[21:16:04] Gesture detected: idle
+[21:16:04] Artwork state: neutral -> shy
+[21:16:04] Artwork state: shy -> annoyed
+[21:16:06] Gesture detected: waving
+[21:16:06] Artwork state: annoyed -> shy
+[21:16:06] Artwork state: shy -> annoyed
+[21:16:06] Artwork state: annoyed -> neutral
+[21:16:07] Gesture detected: idle
+[21:16:14] Artwork state: neutral -> annoyed
+[21:16:17] Artwork state: annoyed -> neutral
+[21:16:18] Artwork state: neutral -> annoyed
+[21:16:19] Artwork state: annoyed -> neutral
+[21:16:20] Artwork state: neutral -> annoyed
+[21:16:21] Artwork state: annoyed -> neutral
+[21:16:22] Artwork state: neutral -> annoyed
+[21:16:23] Artwork state: annoyed -> neutral
+
+============================================================
+Session Summary
+Duration: 77.13 seconds
+Total gestures: 7
+State changes: 42
+
+States duration (seconds):
+  neutral: 38.47s
+  shy: 1.95s
+  scared: 0.00s
+  sleepy: 1.27s
+  annoyed: 35.45s
+
+Final message:
+It's quiet... maybe too quiet for my liking. I feel a bit timid as you interact gently.
+============================================================
+
+============================================================
+New Session - 2026-01-27 21:18:27
+============================================================
+[21:18:28] Artwork state: None -> neutral
+[21:19:17] Gesture detected: idle
+[21:19:17] Artwork state: neutral -> annoyed
+[21:19:17] Artwork state: annoyed -> neutral
+[21:19:41] Gesture detected: waving
+[21:19:41] Artwork state: neutral -> shy
+[21:19:42] Gesture detected: idle
+[21:19:42] Artwork state: shy -> neutral
+[21:19:43] Gesture detected: fist
+[21:19:43] Artwork state: neutral -> scared
+[21:19:43] Artwork state: scared -> neutral
+[21:19:44] Artwork state: neutral -> scared
+[21:19:45] Artwork state: scared -> neutral
+[21:19:51] Gesture detected: idle
+[21:19:52] Gesture detected: waving
+[21:19:52] Artwork state: neutral -> shy
+[21:19:52] Gesture detected: idle
+[21:19:52] Artwork state: shy -> neutral
+[21:21:12] Artwork state: neutral -> annoyed
+[21:21:13] Artwork state: annoyed -> neutral
+[21:21:44] Artwork state: neutral -> sleepy
+[21:21:44] Artwork state: sleepy -> neutral
+[21:21:57] Gesture detected: fist
+[21:21:57] Artwork state: neutral -> scared
+[21:21:58] Gesture detected: idle
+[21:21:58] Artwork state: scared -> neutral
+
+============================================================
+Session Summary
+Duration: 256.62 seconds
+Total gestures: 9
+State changes: 17
+
+States duration (seconds):
+  neutral: 250.81s
+  shy: 1.12s
+  scared: 2.85s
+  sleepy: 0.10s
+  annoyed: 1.73s
+
+Final message:
+Your sudden move made me jump! I got a bit impatient waiting here alone.
+============================================================
+
+============================================================
+New Session - 2026-01-27 21:22:45
+============================================================
+[21:22:46] Artwork state: None -> sleepy
+[21:22:46] Artwork state: sleepy -> neutral
+[21:23:32] Artwork state: neutral -> sleepy
+[21:23:32] Artwork state: sleepy -> neutral
+[21:23:36] Artwork state: neutral -> annoyed
+[21:23:36] Artwork state: annoyed -> sleepy
+[21:23:40] Artwork state: sleepy -> annoyed
+[21:23:41] Artwork state: annoyed -> neutral
+[21:23:42] Artwork state: neutral -> annoyed
+[21:23:43] Artwork state: annoyed -> sleepy
+[21:23:45] Artwork state: sleepy -> neutral
+[21:23:46] Artwork state: neutral -> annoyed
+[21:23:47] Artwork state: annoyed -> sleepy
+[21:23:48] Artwork state: sleepy -> annoyed
+[21:23:49] Artwork state: annoyed -> neutral
+[21:24:14] Artwork state: neutral -> annoyed
+[21:24:14] Gesture detected: idle
+[21:24:15] Artwork state: annoyed -> neutral
+[21:24:16] Gesture detected: waving
+[21:24:16] Artwork state: neutral -> shy
+[21:24:17] Artwork state: shy -> neutral
+[21:24:33] Artwork state: neutral -> annoyed
+[21:24:33] Artwork state: annoyed -> neutral
+[21:24:33] Artwork state: neutral -> annoyed
+[21:24:33] Artwork state: annoyed -> neutral
+[21:24:34] Artwork state: neutral -> annoyed
+[21:24:34] Artwork state: annoyed -> neutral
+[21:24:34] Artwork state: neutral -> annoyed
+[21:24:34] Artwork state: annoyed -> neutral
+[21:24:35] Artwork state: neutral -> annoyed
+[21:24:35] Artwork state: annoyed -> neutral
+[21:24:37] Gesture detected: idle
+[21:25:24] Gesture detected: waving
+[21:25:24] Artwork state: neutral -> shy
+[21:25:24] Artwork state: shy -> neutral
+[21:25:24] Gesture detected: idle
+[21:25:26] Gesture detected: waving
+[21:25:26] Artwork state: neutral -> shy
+[21:25:27] Gesture detected: idle
+[21:25:27] Artwork state: shy -> neutral
+[21:25:33] Gesture detected: fist
+[21:25:33] Artwork state: neutral -> scared
+[21:25:34] Gesture detected: idle
+[21:25:34] Artwork state: scared -> neutral
+[21:26:01] Gesture detected: fist
+[21:26:01] Artwork state: neutral -> scared
+[21:26:01] Gesture detected: idle
+[21:26:01] Artwork state: scared -> neutral
+[21:26:03] Gesture detected: fist
+[21:26:03] Artwork state: neutral -> scared
+[21:26:03] Artwork state: scared -> neutral
+[21:26:08] Gesture detected: idle
+[21:26:18] Gesture detected: waving
+[21:26:18] Artwork state: neutral -> shy
+[21:26:18] Artwork state: shy -> neutral
+[21:26:20] Gesture detected: idle
+[21:26:42] Gesture detected: waving
+[21:26:42] Artwork state: neutral -> shy
+[21:26:43] Gesture detected: idle
+[21:26:43] Artwork state: shy -> neutral
+[21:26:52] Gesture detected: waving
+[21:26:52] Artwork state: neutral -> shy
+[21:26:54] Gesture detected: idle
+[21:26:54] Artwork state: shy -> neutral
+[21:27:04] Gesture detected: fist
+[21:27:04] Artwork state: neutral -> scared
+[21:27:07] Artwork state: scared -> neutral

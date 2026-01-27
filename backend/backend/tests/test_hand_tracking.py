@@ -1,3 +1,16 @@
+"""
+Test completo e dimostrazione del rilevamento gesti delle mani.
+
+Questo script testa tutte le funzionalità di rilevamento gesti aprendo la webcam,
+rilevando mani in tempo reale, calcolando gesti (fist, open hand, waving, clapping),
+applicando smoothing temporale e visualizzando risultati con overlay.
+
+Utilizzo: python test_hand_tracking.py
+Premere Q per uscire.
+
+Dipendenze: cv2, mediapipe, math, collections
+"""
+
 import cv2
 import mediapipe as mp
 import math
@@ -43,6 +56,16 @@ MOVE_THRESHOLD = 0.01  # Ignora tremolii naturali; richiede movimento evidente
 #   Questo riduce i falsi positivi dovuti a jitter o transizioni rapide.
 # ------------------------------------
 def smoothed(buffer_name, new_value):
+    """
+    Applica smoothing temporale a un gesto booleano.
+
+    Args:
+        buffer_name: Nome del buffer nel dizionario smooth_buffers
+        new_value: Nuovo valore booleano del gesto
+
+    Returns:
+        bool: True se il gesto è confermato dallo smoothing
+    """
     smooth_buffers[buffer_name].append(new_value)
     values = smooth_buffers[buffer_name]
 

@@ -1,3 +1,15 @@
+"""
+Test e dimostrazione del rilevamento volto e occhi con MediaPipe.
+
+Questo script testa il rilevamento facciale aprendo la webcam,
+rilevando volti e marcando gli occhi (iridi) in tempo reale.
+Mostra informazioni sul rilevamento e permette di uscire con Q.
+
+Utilizzo: python test_face_tracking.py
+
+Dipendenze: cv2, mediapipe, numpy
+"""
+
 import cv2
 import mediapipe as mp
 import numpy as np
@@ -26,6 +38,17 @@ RIGHT_IRIS = 473
 #   la visibilità e evita di disegnare o usare coordinate invalide.
 # --------------------------------------
 def is_point_visible(pt, w, h):
+    """
+    Verifica se un punto è visibile entro i bordi del frame.
+
+    Args:
+        pt: Tupla (x, y) o None
+        w: Larghezza del frame
+        h: Altezza del frame
+
+    Returns:
+        bool: True se il punto è valido e visibile
+    """
     """Ritorna True se il punto è interno ai bordi del frame."""
     if pt is None:
         return False
@@ -42,6 +65,17 @@ def is_point_visible(pt, w, h):
 #    Ritorna due tuple (left, right) con coordinate pixel o None.
 # --------------------------------------
 def get_eye_centers(landmarks, w, h):
+    """
+    Estrae e valida le coordinate dei centri degli occhi.
+
+    Args:
+        landmarks: Lista di landmark del volto da MediaPipe
+        w: Larghezza del frame
+        h: Altezza del frame
+
+    Returns:
+        tuple: (left_eye_center, right_eye_center) come tuple (x,y) o None
+    """
     
     left = None
     right = None
@@ -76,6 +110,18 @@ def get_eye_centers(landmarks, w, h):
 #   La funzione ritorna una tupla contenente il punto target e le informazioni sugli occhi rilevati.
 # --------------------------------------
 def calculate_target_point(left, right, frame_w, frame_h):
+    """
+    Calcola il punto target basato sugli occhi rilevati.
+
+    Args:
+        left: Tupla (x,y) dell'occhio sinistro o None
+        right: Tupla (x,y) dell'occhio destro o None
+        frame_w: Larghezza del frame
+        frame_h: Altezza del frame
+
+    Returns:
+        tuple: (target_point, eyes_detected_count)
+    """
     if left and right:
         # centro tra i due occhi
         x = (left[0] + right[0]) // 2
@@ -104,6 +150,12 @@ def calculate_target_point(left, right, frame_w, frame_h):
 # --------------------------------------
 
 def main():
+    """
+    Funzione principale per test del rilevamento volto.
+
+    Apre la webcam, elabora frame in tempo reale, rileva volti e occhi,
+    visualizza overlay e informazioni diagnostiche.
+    """
     cap = cv2.VideoCapture(0)
 
     while True:

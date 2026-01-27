@@ -36,87 +36,14 @@ export function RiveCharacter({
   // Debug: Log when Rive instance and state machine are ready
   useEffect(() => {
     if (rive) {
-      console.log('[Rive Debug] ✓ Rive instance loaded:', {
-        file: riveFile,
-        stateMachine: stateMachineName,
-        isPlaying: rive.isPlaying,
-        isPaused: rive.isPaused,
-        isStopped: rive.isStopped,
-      });
-
-      // Try to get the state machine and list all inputs
-      const stateMachineNames = rive.stateMachineNames;
-      console.log('[Rive Debug] Available state machines:', stateMachineNames);
-
-      if (!stateMachineNames || stateMachineNames.length === 0) {
-        console.error('[Rive Debug] ✗ NO STATE MACHINES FOUND in Rive file!');
-      } else if (!stateMachineNames.includes(stateMachineName)) {
-        console.error(`[Rive Debug] ✗ State machine "${stateMachineName}" NOT FOUND. Available:`, stateMachineNames);
-      } else {
-        console.log(`[Rive Debug] ✓ State machine "${stateMachineName}" found`);
-      }
-
-      // Get all inputs from the state machine
-      if (rive.stateMachineInputs) {
-        const inputs = rive.stateMachineInputs(stateMachineName);
-        if (!inputs || inputs.length === 0) {
-          console.error('[Rive Debug] ✗ NO INPUTS FOUND in state machine!');
-        } else {
-          console.log('[Rive Debug] ✓ State machine inputs found:', inputs.length);
-          inputs.forEach(input => {
-            console.log(`[Rive Debug]   - "${input.name}" (type: ${input.type}, value: ${input.value})`);
-          });
-
-          // Check which inputs we're looking for exist
-          const expectedInputs = ['headX', 'headY', 'eyeOpenLeft', 'eyeOpenRight', 'IsScared', 'IsShy', 'IsAnnoyed', 'IsSleepy'];
-          const foundInputNames = inputs.map(i => i.name);
-
-          console.log('[Rive Debug] 🔍 Input name matching:');
-          expectedInputs.forEach(expected => {
-            const found = foundInputNames.includes(expected);
-            console.log(`[Rive Debug]   ${found ? '✓' : '✗'} "${expected}" ${found ? 'EXISTS' : 'MISSING'}`);
-          });
-
-          // Show inputs that exist but we're not using
-          const unexpectedInputs = foundInputNames.filter(name => !expectedInputs.includes(name));
-          if (unexpectedInputs.length > 0) {
-            console.log('[Rive Debug] ⚠️  Additional inputs in file (not being used):');
-            unexpectedInputs.forEach(name => {
-              console.log(`[Rive Debug]   - "${name}"`);
-            });
-          }
-        }
-      } else {
-        console.error('[Rive Debug] ✗ stateMachineInputs method not available');
-      }
-
-      // Try to manually play if not playing
-      if (!rive.isPlaying) {
-        console.warn('[Rive Debug] ⚠️  Animation not playing, attempting to start...');
-        try {
-          rive.play();
-          console.log('[Rive Debug] ✓ Animation started');
-        } catch (e) {
-          console.error('[Rive Debug] ✗ Failed to start animation:', e);
-        }
-      }
-    } else {
-      console.warn('[Rive Debug] ⚠️  Rive instance not loaded yet');
+      console.log('[Rive Debug] ✓ Rive instance loaded');
     }
-  }, [rive, riveFile, stateMachineName]);
+  }, [rive]);
 
   // Debug: Log input connections
   useEffect(() => {
-    console.log('[Rive Debug] Input connections:', {
-      headX: !!headXInput,
-      headY: !!headYInput,
-      eyeOpenLeft: !!eyeOpenLeftInput,
-      eyeOpenRight: !!eyeOpenRightInput,
-      isScared: !!isScaredInput,
-      isShy: !!isShyInput,
-      isAnnoyed: !!isAnnoyedInput,
-      isSleepy: !!isSleepyInput,
-    });
+    const connectedInputs = [headXInput, headYInput, eyeOpenLeftInput, eyeOpenRightInput, isScaredInput, isShyInput, isAnnoyedInput, isSleepyInput].filter(Boolean).length;
+    console.log(`[Rive Debug] ${connectedInputs}/8 inputs connected`);
   }, [headXInput, headYInput, eyeOpenLeftInput, eyeOpenRightInput, isScaredInput, isShyInput, isAnnoyedInput, isSleepyInput]);
 
   // Track previous state to restore when brightness returns to normal
@@ -135,28 +62,35 @@ export function RiveCharacter({
   useEffect(() => {
     if (!trackingData) return;
 
-    let updated = false;
-    if (headXInput) {
-      headXInput.value = trackingData.headX;
-      updated = true;
-    }
-    if (headYInput) {
-      headYInput.value = trackingData.headY;
-    }
-    if (eyeOpenLeftInput) {
-      eyeOpenLeftInput.value = trackingData.eyeOpenLeft;
-    }
-    if (eyeOpenRightInput) {
-      eyeOpenRightInput.value = trackingData.eyeOpenRight;
-    }
+    try {
+      let updated = false;
+      if (headXInput) {
+        headXInput.value = trackingData.headX;
+        updated = true;
+      }
+      if (headYInput) {
+        headYInput.value = trackingData.headY;
+        updated = true;
+      }
+      if (eyeOpenLeftInput) {
+        eyeOpenLeftInput.value = trackingData.eyeOpenLeft;
+        updated = true;
+      }
+      if (eyeOpenRightInput) {
+        eyeOpenRightInput.value = trackingData.eyeOpenRight;
+        updated = true;
+      }
 
-    if (updated) {
-      console.log('[Rive Numeric] Updated inputs:', {
-        headX: trackingData.headX.toFixed(2),
-        headY: trackingData.headY.toFixed(2),
-        eyeOpenLeft: trackingData.eyeOpenLeft.toFixed(2),
-        eyeOpenRight: trackingData.eyeOpenRight.toFixed(2),
-      });
+      if (updated) {
+        console.log('[Rive Numeric] Updated inputs:', {
+          headX: trackingData.headX.toFixed(2),
+          headY: trackingData.headY.toFixed(2),
+          eyeOpenLeft: trackingData.eyeOpenLeft.toFixed(2),
+          eyeOpenRight: trackingData.eyeOpenRight.toFixed(2),
+        });
+      }
+    } catch (error) {
+      console.error('[Rive Numeric] Error updating inputs:', error);
     }
   }, [trackingData, headXInput, headYInput, eyeOpenLeftInput, eyeOpenRightInput]);
 
@@ -174,8 +108,6 @@ export function RiveCharacter({
       // Count consecutive low brightness frames
       lowBrightnessCounter.current++;
       normalBrightnessCounter.current = 0;
-
-      console.log(`[Rive State] Low brightness detected (${lowBrightnessCounter.current}/${FRAMES_REQUIRED} frames)`);
 
       if (lowBrightnessCounter.current >= FRAMES_REQUIRED) {
         // Entering sleepy state - save current state

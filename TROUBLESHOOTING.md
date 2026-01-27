@@ -42,7 +42,7 @@
 
 **Added** (backend/main.py:320-326):
 ```
-[00123] L✓:fist     R✗:--       Clap:False | STATE: SCARED
+[00123] L✓:fist     R✗:--       | STATE: SCARED
 ```
 
 Legend:
@@ -90,17 +90,17 @@ Legend:
 - **Frontend State**: "State: scared"
 - **Overlay**: Red = SCARED
 
-#### Test 3: Annoyed (Wave)
+#### Test 3: Shy (Wave)
 - **Action**: Open hand and wave it side to side
-- **Backend Console**: `L✓:waving   R✗:--       STATE: ANNOYED`
-- **Frontend State**: "State: annoyed"
-- **Overlay**: Orange = ANNOYED
-
-#### Test 4: Shy (Clap)
-- **Action**: Clap hands together
-- **Backend Console**: `L✓:idle     R✓:idle     Clap:True | STATE: SHY`
+- **Backend Console**: `L✓:waving   R✗:--       STATE: SHY`
 - **Frontend State**: "State: shy"
 - **Overlay**: Pink = SHY
+
+#### Test 4: Annoyed (No Face)
+- **Action**: Move out of camera view or cover face
+- **Backend Console**: `L✗:--       R✗:--       STATE: ANNOYED`
+- **Frontend State**: "State: annoyed"
+- **Overlay**: Orange = ANNOYED
 
 ## Common Issues
 
@@ -135,7 +135,6 @@ curl -O https://storage.googleapis.com/mediapipe-models/hand_landmarker/hand_lan
 3. **Gesture detection thresholds**
    - Fist: All fingers must be clearly curled
    - Waving: Hand must be open AND moving
-   - Clapping: Both hands must be close together
 
 ### Overlay Circle Moving Randomly
 
@@ -231,7 +230,7 @@ Gesture Recognition (fist/open/moving)
   ↓
 Temporal Smoothing (15 frames)
   ↓
-State Logic (priority: scared > annoyed > shy > neutral)
+State Logic (priority: scared > shy > annoyed > neutral)
   ↓
 WebSocket JSON
   ↓

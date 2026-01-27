@@ -7,4 +7,5 @@ echo "📡 WebSocket will be available at ws://localhost:8080"
 echo ""
 
 cd backend
-python3 main.py
+# Use virtual environment Python
+../.venv/bin/python main.py

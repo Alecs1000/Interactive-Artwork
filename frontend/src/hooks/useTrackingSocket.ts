@@ -19,8 +19,8 @@ const DEFAULT_TRACKING_DATA: TrackingData = {
   headX: 0,
   headY: 0,
   headRotation: 0,
-  eyeOpenLeft: 1,
-  eyeOpenRight: 1,
+  eyeOpenLeft: 0,
+  eyeOpenRight: 0,
   state: 'neutral',
 };
 
@@ -71,14 +71,21 @@ export function useTrackingSocket(
           setFullData(data);
 
           // Extract Rive data from backend payload
+          let riveData = null;
           if (data.rive) {
-            setTrackingData(data.rive as TrackingData);
-          } else {
+            riveData = data.rive as TrackingData;
+          } else if (typeof data.headX === 'number' && typeof data.state === 'string') {
             // Fallback to direct data if no nested rive object
-            setTrackingData(data as TrackingData);
+            riveData = data as TrackingData;
+          }
+
+          if (riveData) {
+            setTrackingData(riveData);
+          } else {
+            console.warn('Received data but no valid tracking data found:', data);
           }
         } catch (e) {
-          console.error('Failed to parse tracking data:', e);
+          console.error('Failed to parse tracking data:', e, 'Raw data:', event.data);
         }
       };
 

@@ -1,3 +1,16 @@
+"""
+Test e dimostrazione del calcolo della luminosità della camera.
+
+Questo script testa la funzione di calcolo luminosità aprendo la webcam,
+catturando frame in tempo reale e calcolando la luminosità media.
+Mostra il valore sia in console che visivamente sul frame.
+
+Utilizzo: python test_camera_brightness.py
+Premere Q per uscire.
+
+Dipendenze: cv2, numpy
+"""
+
 import cv2
 import numpy as np
 
@@ -7,6 +20,22 @@ import numpy as np
 #   Gestisce tre intervalli per fornire un valore coerente anche in condizioni estreme di luce molto bassa o molto alta.
 # --------------------------------------
 def get_brightness(frame):
+    """
+    Calcola la luminosità del frame con mappatura non lineare.
+
+    Converte il frame in scala di grigi e applica una mappatura non lineare
+    per gestire meglio le condizioni estreme di luminosità:
+    - 0-30: mappato a 0
+    - 31-100: mappato linearmente a 0-50
+    - 101-170: mappato linearmente a 51-100
+    - 171+: mappato a 100
+
+    Args:
+        frame: Frame BGR da analizzare
+
+    Returns:
+        int: Luminosità normalizzata (0-100)
+    """
     # Converti in scala di grigi
     gray = cv2.cvtColor(frame, cv2.COLOR_BGR2GRAY)
     # Calcola la luminosità media
@@ -31,6 +60,12 @@ def get_brightness(frame):
 #   visivo semplice. Permette di uscire premendo Q.
 # --------------------------------------
 def main():
+    """
+    Funzione principale per test interattivo della luminosità.
+
+    Apre la webcam, cattura frame in tempo reale, calcola e visualizza
+    la luminosità sia numericamente che con overlay sul video.
+    """
     # Apertura webcam
     cap = cv2.VideoCapture(0)
     if not cap.isOpened():

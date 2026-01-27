@@ -183,8 +183,8 @@ export function WebcamView({ showControls = false, trackingData, fullData, onBri
       let stateColor = '#00ff00';
       switch (trackingData.state) {
         case 'scared': stateColor = '#ff0000'; break;
-        case 'annoyed': stateColor = '#ff9800'; break;
         case 'shy': stateColor = '#ff69b4'; break;
+        case 'annoyed': stateColor = '#ff9800'; break;
         case 'neutral': stateColor = '#00ff00'; break;
       }
 
@@ -207,10 +207,9 @@ export function WebcamView({ showControls = false, trackingData, fullData, onBri
       ctx.fillText('Gesture Controls:', 15, h - 100);
       ctx.font = '11px monospace';
       ctx.fillText('👊 Fist → SCARED', 15, h - 80);
-      ctx.fillText('👋 Wave (move hand) → ANNOYED', 15, h - 60);
-      ctx.fillText('👏 Clap → SHY', 15, h - 40);
-      ctx.fillText('🟢 Green = Face tracking', 15, h - 20);
-      ctx.fillText('[F=Fist O=Open M=Moving]', 15, h - 5);
+      ctx.fillText('👋 Wave (move hand) → SHY', 15, h - 60);
+      ctx.fillText('🟢 Green = Face tracking', 15, h - 40);
+      ctx.fillText('[F=Fist O=Open M=Moving]', 15, h - 20);
     };
 
     const interval = setInterval(drawTracking, 33); // ~30fps

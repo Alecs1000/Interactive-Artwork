@@ -45,11 +45,11 @@ function App() {
                   <span>{trackingData.headY.toFixed(2)}</span>
                 </div>
                 <div className="debug-value">
-                  <span>Left Eye:</span>
+                  <span>Eye Open Left:</span>
                   <span>{trackingData.eyeOpenLeft.toFixed(2)}</span>
                 </div>
                 <div className="debug-value">
-                  <span>Right Eye:</span>
+                  <span>Eye Open Right:</span>
                   <span>{trackingData.eyeOpenRight.toFixed(2)}</span>
                 </div>
               </div>
@@ -59,7 +59,13 @@ function App() {
 
         <div className="right-panel">
           <div className="artwork-label">Animated Artwork</div>
-          <RiveCharacter trackingData={trackingData} brightness={brightness} />
+          {trackingData ? (
+            <RiveCharacter trackingData={trackingData} brightness={brightness} />
+          ) : (
+            <div style={{ padding: '20px', background: '#f0f0f0', borderRadius: '8px' }}>
+              Waiting for tracking data...
+            </div>
+          )}
         </div>
       </main>
     </div>

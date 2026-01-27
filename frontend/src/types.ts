@@ -9,9 +9,9 @@ export interface TrackingData {
 
 export type TrackingState =
   | 'neutral'   // Default state - nothing happening
-  | 'shy'       // Applause detected
+  | 'shy'       // Waving detected
   | 'scared'    // Fist detected
-  | 'annoyed'   // Waving detected
+  | 'annoyed'   // No face detected
   | 'sleepy';   // Low brightness detected
 
 export interface RiveInputs {
